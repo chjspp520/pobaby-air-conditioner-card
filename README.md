@@ -93,12 +93,11 @@ features:
     toggle_attribute: 'preset_mode'
     toggle_value: 'silent'
     icon: 'mdi:volume-off'
-  - type: webpage
-    name: '空调手册'
-    url: 'https://example.com/ac-manual'
-    width: 800
-    height: 600
-    icon: 'mdi:book-open'
+  - type: toggle
+    switch_entity: select.xiaomi_cn_572101627_m6_vertical_angle_p_3_6
+    switch_name: ⤓
+    toggle_attribute: current_option
+    toggle_value: 下定格（地毯风）
 
 swing_buttons:
   - type: toggle
