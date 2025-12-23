@@ -97,7 +97,7 @@ features:
     switch_entity: select.xiaomi_cn_572101627_m6_vertical_angle_p_3_6
     switch_name: ⤓
     toggle_attribute: current_option
-    toggle_value: 下定格（地毯风）
+    toggle_value: 下定格（地毯风）           # 激活的选项值
 
 swing_buttons:
   - type: toggle
