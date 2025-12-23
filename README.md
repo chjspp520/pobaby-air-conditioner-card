@@ -114,11 +114,11 @@ swing_buttons:
     toggle_attribute: current_option
     toggle_value: auto  # 激活状态值
 
-webpage:
-  url: 'https://example.com/weather'
-  width: '100%'
-  height: '200px'
-  zoom: 0.8
+webpage:                                    #正常使用不要加此项
+  url: 'https://example.com/weather'        #正常使用不要加此项
+  width: '100%'                            #正常使用不要加此项
+  height: '200px'                           #正常使用不要加此项
+  zoom: 0.8                                   #正常使用不要加此项
 ```
 
 ## 配置参数详解
