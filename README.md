@@ -75,6 +75,8 @@ width: '400px'                  # 卡片宽度（可选）
 type: 'custom:pobaby-air-conditioner-card'
 entity: climate.living_room_ac
 name: '客厅空调'
+current_temperature: sensor.living_room_temperature # 配置温度传感器实体
+power_display_entity: sensor.ertongfang_ac_gonglv # 配置功率传感器实体
 width: 'calc(100vw - 20px)'
 power_entity: sensor.ac_power_usage
 features:
@@ -249,6 +251,14 @@ webpage:                                    #正常使用不要加此项
 - 支持基础空调控制功能
 - 添加使用统计功能
 - 实现响应式设计
+### v1.0.1
+- 使用情况统计新增缓存，优化数据获取
+### v1.0.2
+1、新增配置室内温度实体（当配置此实体后，优先使用该实体，不配置则使用空调再带的温度）。
+2、新增功率显示，当配置此实体，会在室内温度后方显示实时功率。
+3、新增定时器，会在"功能"后方显示定时设置（该功能需要定时器卡片支持，后续发布），当没有配置features时不显示定时器（可以配置一个空的features即可）
+current_temperature: sensor.living_room_temperature # 配置温度传感器实体
+power_display_entity: sensor.ertongfang_ac_gonglv # 配置功率传感器实体
 
 ## 贡献指南
 
